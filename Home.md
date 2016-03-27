@@ -54,7 +54,7 @@ Get the language, hashtags, and text (tweet) of the last 30 tweets:
 
 `tw = TwitterFingerprint("google")`
 
-tw.obtainLastTweets(limit=30,verbose=False)`
+`tw.obtainLastTweets(limit=30,verbose=False)`
 
 `for tweet in tw.tweets:`
 
