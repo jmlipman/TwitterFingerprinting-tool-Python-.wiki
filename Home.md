@@ -1,5 +1,6 @@
 **Version: 0.1**
 **Date: 27 March 2016**
+http://delanover.com/2016/03/27/twitterfingerprinting-tool-for-python-library/
 
 ## Introduction
 This library was made to extract information about Twitter accounts so it can be used in bigger projects if needed.
@@ -37,3 +38,24 @@ Keys: "hashtags", "mentions", "date", "id", "lang", "text", "data", "rtsandlikes
 Amount of tweets stored
 
 ## Examples
+Get all the images uploaded from a specific user:
+
+`from TwitterFingerprint import TwitterFingerprint`
+`tw = TwitterFingerprint("google")`
+`tw.obtainLastTweets() # Get all tweets`
+`tw.getPicturesLinks(savePath="images/",includeRTs=0)`
+
+Get the language, hashtags, and text (tweet) of the last 30 tweets:
+
+`from TwitterFingerprint import TwitterFingerprint`
+`tw = TwitterFingerprint("google")`
+`tw.obtainLastTweets(limit=30,verbose=False)`
+`for tweet in tw.tweets:`
+	`print(tweet["lang"],tweet["hashtags"],tweet["text"])`
+
+Get three histograms (months, weekdays, hours) of the last 500 tweets. Interesting when analyzing when someone is using Twitter.
+
+`from TwitterFingerprint import TwitterFingerprint`
+`tw = TwitterFingerprint("google")`
+`tw.obtainLastTweets(limit=500)`
+`[histMonths,histWeekdays,histHours] = tw.getHistograms()`
