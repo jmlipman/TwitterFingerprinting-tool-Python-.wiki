@@ -50,15 +50,22 @@ Get all the images uploaded from a specific user:
 
 Get the language, hashtags, and text (tweet) of the last 30 tweets:
 
-`from TwitterFingerprint import TwitterFingerprint
-tw = TwitterFingerprint("google")
-tw.obtainLastTweets(limit=30,verbose=False)
-for tweet in tw.tweets:
-	print(tweet["lang"],tweet["hashtags"],tweet["text"])`
+`from TwitterFingerprint import TwitterFingerprint`
+
+`tw = TwitterFingerprint("google")`
+
+tw.obtainLastTweets(limit=30,verbose=False)`
+
+`for tweet in tw.tweets:`
+
+`	print(tweet["lang"],tweet["hashtags"],tweet["text"])`
 
 Get three histograms (months, weekdays, hours) of the last 500 tweets. Interesting when analyzing when someone is using Twitter.
 
-`from TwitterFingerprint import TwitterFingerprint
-tw = TwitterFingerprint("google")
-tw.obtainLastTweets(limit=500)
-[histMonths,histWeekdays,histHours] = tw.getHistograms()`
+`from TwitterFingerprint import TwitterFingerprint`
+
+`tw = TwitterFingerprint("google")`
+
+`tw.obtainLastTweets(limit=500)`
+
+`[histMonths,histWeekdays,histHours] = tw.getHistograms()`
