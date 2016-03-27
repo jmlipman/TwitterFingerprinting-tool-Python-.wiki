@@ -40,10 +40,13 @@ Amount of tweets stored
 ## Examples
 Get all the images uploaded from a specific user:
 
-`from TwitterFingerprint import TwitterFingerprint
-tw = TwitterFingerprint("google")
-tw.obtainLastTweets() # Get all tweets
-tw.getPicturesLinks(savePath="images/",includeRTs=0)`
+`from TwitterFingerprint import TwitterFingerprint`
+
+`tw = TwitterFingerprint("google")`
+
+`tw.obtainLastTweets() # Get all tweets`
+
+`tw.getPicturesLinks(savePath="images/",includeRTs=0)`
 
 Get the language, hashtags, and text (tweet) of the last 30 tweets:
 
